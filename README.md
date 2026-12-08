@@ -58,6 +58,10 @@ Actualmente trabajo con tecnologías frontend y backend, bases de datos, herrami
 ![C Sharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
 ### Frameworks y librerías
 
@@ -67,12 +71,29 @@ Actualmente trabajo con tecnologías frontend y backend, bases de datos, herrami
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-B5179E?style=flat-square)
+![Brython](https://img.shields.io/badge/Brython-356DAD?style=flat-square)
+![Auth.js](https://img.shields.io/badge/Auth.js-3730A3?style=flat-square)
 
-### Bases de datos
+### Móvil y escritorio
+
+![Android](https://img.shields.io/badge/Android-1B7C50?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-2563EB?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-237C86?style=flat-square&logo=tauri&logoColor=white)
+
+### Bases de datos y persistencia
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-176B4A?style=flat-square&logo=supabase&logoColor=white)
+![Room](https://img.shields.io/badge/Room-1B7C50?style=flat-square)
 
 ### Herramientas y plataformas
 
@@ -82,6 +103,12 @@ Actualmente trabajo con tecnologías frontend y backend, bases de datos, herrami
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-245AAD?style=flat-square&logo=githubactions&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-397C31?style=flat-square&logo=vitest&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![Turborepo](https://img.shields.io/badge/Turborepo-A71948?style=flat-square&logo=turborepo&logoColor=white)
+![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-A84A00?style=flat-square&logo=cloudflare&logoColor=white)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-006EA0?style=flat-square&logo=mercadopago&logoColor=white)
 
 ### Inteligencia artificial y automatización
 
@@ -89,6 +116,7 @@ Actualmente trabajo con tecnologías frontend y backend, bases de datos, herrami
 ![AI Agents](https://img.shields.io/badge/Agentes_de_IA-7C3AED?style=flat-square)
 ![Automation](https://img.shields.io/badge/Automatización-FF6F00?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
+![Anthropic API](https://img.shields.io/badge/Anthropic_API-9C503B?style=flat-square&logo=anthropic&logoColor=white)
 
 ### Otros intereses
 
