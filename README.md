@@ -4,16 +4,6 @@
   <img src="./assets/Alejo-Dev-v3.gif" alt="Banner de Alejo Rodríguez" width="100%" />
 </p>
 
-<h1 align="center">¡Hola! Soy Alejo Rodríguez 🐱‍👤</h1>
-
-<p align="center">
-  <strong>Desarrollador Full-Stack · Backend · Automatización · Inteligencia Artificial</strong>
-</p>
-
-<p align="center">
-  Construyo aplicaciones web, APIs y sistemas que convierten ideas en soluciones reales.
-</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/alejo-rodriguez-43b561387/"><img src="./assets/contact-linkedin-v3.gif" alt="LinkedIn" width="30%" /></a>
   <a href="mailto:rodaleagu@gmail.com"><img src="./assets/contact-correo-v3.gif" alt="Correo" width="30%" /></a>
