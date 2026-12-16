@@ -15,15 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alejo-rodriguez-43b561387/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Perfil de LinkedIn" />
-  </a>
-  <a href="mailto:rodaleagu@gmail.com">
-    <img src="https://img.shields.io/badge>Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar un email" />
-  </a>
-  <a href="https://rodriguez-alejo-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Visitar portfolio" />
-  </a>
+  <a href="https://www.linkedin.com/in/alejo-rodriguez-43b561387/"><img src="./assets/contact-linkedin-v3.gif" alt="LinkedIn" width="30%" /></a>
+  <a href="mailto:rodaleagu@gmail.com"><img src="./assets/contact-correo-v3.gif" alt="Correo" width="30%" /></a>
+  <a href="https://rodriguez-alejo-portfolio.netlify.app/"><img src="./assets/contact-portfolio-v3.gif" alt="Portfolio" width="30%" /></a>
 </p>
 
 ---
