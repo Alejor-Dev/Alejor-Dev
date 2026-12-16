@@ -61,20 +61,9 @@
 <a href="https://github.com/Alejor-Dev/gods-eye-view"><img width="49%" src="./assets/gods-eye-view-v3.gif" alt="God’s Eye View — Explorá vuelos, barcos y sismos en un globo 3D desde el navegador."></a><br/>
 </p>
 
-## Certificaciones e intereses
+## Intereses e idiomas
 
-- Desarrollo web frontend y backend.
-- Git y GitHub.
-- SQL y bases de datos.
-- Python y agentes de inteligencia artificial.
-- Automatización de procesos.
-- Desarrollo de videojuegos con Unity y Godot.
-- Diseño de interfaces y experiencia de usuario.
-
-## Idiomas
-
-- Español: nativo.
-- Inglés: intermedio.
+<img src="./assets/Intereses-Idiomas-v3.gif" width="100%" alt="Intereses: desarrollo web frontend y backend, Git y GitHub, SQL y bases de datos, Python y agentes de IA, automatización de procesos, videojuegos con Unity y Godot, diseño de interfaces y experiencia de usuario. Idiomas: español nativo e inglés intermedio." />
 
 ## Contacto
 
