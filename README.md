@@ -20,7 +20,7 @@
   <a href="https://rodriguez-alejo-portfolio.netlify.app/"><img src="./assets/contact-portfolio-v3.gif" alt="Portfolio" width="30%" /></a>
 </p>
 
----
+<img src="./assets/separador-codigo-v2.gif" width="100%" alt="" />
 
 ## Sobre mí
 
@@ -37,6 +37,8 @@
 - Integración de servicios externos.
 - Despliegue y publicación de aplicaciones.
 
+<img src="./assets/separador-circuito-v2.gif" width="100%" alt="" />
+
 ## Tecnologías
 
 <p align="center">
@@ -49,6 +51,8 @@
 <img src="./assets/stack/stack-07-v3.gif" width="408" alt="Plataformas y diseño — Netlify, Vercel, Cloudflare Tunnel, Mercado Pago, Figma, Notion">
 <img src="./assets/stack/stack-08-v3.gif" width="408" alt="Móvil, escritorio y juegos — Android, Jetpack Compose, Tauri, Unity, Godot"><br/>
 </p>
+
+<img src="./assets/separador-orbita-v2.gif" width="100%" alt="" />
 
 ## Proyectos destacados
 
