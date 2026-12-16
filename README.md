@@ -1,7 +1,7 @@
 
 <!-- Banner principal -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9179b934-5cdc-4b2c-96e5-50b22dcb6cb3" alt="Banner de Alejo Rodríguez" width="100%" />
+  <img src="./assets/Alejo-Dev-v3.gif" alt="Banner de Alejo Rodríguez" width="100%" />
 </p>
 
 <h1 align="center">¡Hola! Soy Alejo Rodríguez 🐱‍👤</h1>
