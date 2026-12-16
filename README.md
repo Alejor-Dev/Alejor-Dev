@@ -69,14 +69,10 @@
 
 <img src="./assets/Intereses-Idiomas-v3.gif" width="100%" alt="Intereses: desarrollo web frontend y backend, Git y GitHub, SQL y bases de datos, Python y agentes de IA, automatización de procesos, videojuegos con Unity y Godot, diseño de interfaces y experiencia de usuario. Idiomas: español nativo e inglés intermedio." />
 
-## Contacto
-
-Si quieres hablar sobre desarrollo web, backend, automatización, inteligencia artificial o colaborar en un proyecto:
-
-- [LinkedIn](https://www.linkedin.com/in/alejo-rodriguez-43b561387/)
-- [Portfolio](https://rodriguez-alejo-portfolio.netlify.app/)
-- [rodaleagu@gmail.com](mailto:rodaleagu@gmail.com)
+<img src="./assets/footer-alejo-v2.gif" width="100%" alt="¿Creamos algo juntos? Gracias por visitar mi perfil." />
 
 <p align="center">
-  Gracias por visitar mi perfil.
+  <a href="https://www.linkedin.com/in/alejo-rodriguez-43b561387/"><img src="./assets/contact-linkedin-v3.gif" alt="LinkedIn" width="32%" /></a>
+  <a href="mailto:rodaleagu@gmail.com"><img src="./assets/contact-correo-v3.gif" alt="Correo" width="32%" /></a>
+  <a href="https://rodriguez-alejo-portfolio.netlify.app/"><img src="./assets/contact-portfolio-v3.gif" alt="Portfolio" width="32%" /></a>
 </p>
