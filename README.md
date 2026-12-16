@@ -28,14 +28,12 @@
 
 ## Áreas de especialización
 
-- Desarrollo de aplicaciones web.
-- Desarrollo de APIs REST y servicios backend.
-- Automatización de procesos.
-- Integración de inteligencia artificial.
-- Desarrollo frontend responsive.
-- Diseño y gestión de bases de datos.
-- Integración de servicios externos.
-- Despliegue y publicación de aplicaciones.
+<p align="center">
+<img src="./assets/area-monitor-smartphone.png" alt="Aplicaciones web — Creo interfaces para celulares, tablets y computadoras." width="404" />
+<img src="./assets/area-server.png" alt="Backend y APIs REST — Desarrollo servicios que conectan apps con plataformas externas." width="404" /><br/>
+<img src="./assets/area-brain-circuit.png" alt="Automatización e IA — Integro IA en flujos de trabajo y automatizo tareas repetitivas." width="404" />
+<img src="./assets/area-database.png" alt="Datos y despliegue — Diseño y administro bases de datos. Publico aplicaciones web." width="404" /><br/>
+</p>
 
 <img src="./assets/separador-circuito-v2.gif" width="100%" alt="" />
 
