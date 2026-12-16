@@ -24,11 +24,7 @@
 
 ## Sobre mí
 
-Soy Ingeniero en Informática y Desarrollador Full-Stack de Tucumán, Argentina.
-
-Me especializo en el desarrollo de aplicaciones web, APIs, automatización de procesos e integración de inteligencia artificial. Me interesa crear soluciones claras, funcionales y mantenibles, siempre buscando aprender nuevas tecnologías y mejorar mis habilidades.
-
-Actualmente trabajo con tecnologías frontend y backend, bases de datos, herramientas de despliegue y sistemas basados en IA.
+<img src="./assets/Sobre-mi-Alejo-v2.gif" width="100%" alt="Soy Alejo Rodríguez, ingeniero en Informática y desarrollador Full-Stack de Tucumán, Argentina. Desarrollo aplicaciones web y APIs REST, automatizo procesos e integro IA. Trabajo con React, TypeScript, Node.js, Python, PostgreSQL y MongoDB." />
 
 ## Áreas de especialización
 
