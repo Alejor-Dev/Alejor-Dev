@@ -46,7 +46,7 @@
 
 <p align="center">
 <a href="https://github.com/Alejor-Dev/MSSR"><img width="49%" src="./assets/MSSR-v3.gif" alt="MSSR — Recomienda herramientas y tareas según la intención de cada pedido."></a>
-<a href="https://github.com/Alejor-Dev/Proyect-CV-IA"><img width="49%" src="./assets/Proyect-CV-IA-v3.gif" alt="Project-CV.IA — Optimiza CV y perfiles de LinkedIn para los filtros de selección."></a><br/>
+<a href="https://github.com/Alejor-Dev/job-radar"><img width="49%" src="./assets/Job-Radar.gif" alt="Job Radar — Busca ofertas de empleo y filtra las que se ajustan a tu perfil."></a><br/>
 <a href="https://github.com/Alejor-Dev/OmnySys"><img width="49%" src="./assets/OmnySys-v3.gif" alt="OmnySys — Analiza cómo se conecta el código y detecta estructuras duplicadas."></a>
 <a href="https://github.com/Alejor-Dev/Agentic_AI_sql"><img width="49%" src="./assets/Agentic_AI_sql-v3.gif" alt="Agentic AI SQL — Un agente de ventas que trabaja con consultas SQL."></a><br/>
 <a href="https://github.com/Alejor-Dev/Remote-Control-HUB"><img width="49%" src="./assets/Remote-Control-HUB-v3.gif" alt="Remote Control HUB — Usá tu celular como teclado y panel táctil de tu PC por Wi-Fi."></a>
