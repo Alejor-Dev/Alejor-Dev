@@ -50,7 +50,7 @@
 <a href="https://github.com/Alejor-Dev/OmnySys"><img width="49%" src="./assets/OmnySys-v3.gif" alt="OmnySys — Analiza cómo se conecta el código y detecta estructuras duplicadas."></a>
 <a href="https://github.com/Alejor-Dev/Agentic_AI_sql"><img width="49%" src="./assets/Agentic_AI_sql-v3.gif" alt="Agentic AI SQL — Un agente de ventas que trabaja con consultas SQL."></a><br/>
 <a href="https://github.com/Alejor-Dev/Remote-Control-HUB"><img width="49%" src="./assets/Remote-Control-HUB-v3.gif" alt="Remote Control HUB — Usá tu celular como teclado y panel táctil de tu PC por Wi-Fi."></a>
-<a href="https://github.com/Alejor-Dev/gods-eye-view"><img width="49%" src="./assets/gods-eye-view-v3.gif" alt="God’s Eye View — Explorá vuelos, barcos y sismos en un globo 3D desde el navegador."></a><br/>
+<a href="https://github.com/Alejor-Dev/CodeST"><img width="49%" src="./assets/CodeST.gif" alt="CodeST — Editor de código liviano para equipos con pocos recursos. Desarrollado con Rust e iced."></a><br/>
 </p>
 
 ## Intereses e idiomas
